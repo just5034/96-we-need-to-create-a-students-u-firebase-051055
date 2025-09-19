@@ -1,0 +1,1 @@
+{"name": "96-we-need-to-create-a-students-u-firebase-051055", "spec": {"port": 8000, "containers": [{"image": "", "name": "96-we-need-to-create-a-students-u-firebase-051055", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
